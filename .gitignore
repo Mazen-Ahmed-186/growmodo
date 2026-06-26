@@ -1,0 +1,27 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# WordPress runtime files mounted by Docker
+wordpress/
+wp-admin/
+wp-includes/
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+wp-content/debug.log
+
+# Local environment
+.env
+.env.local
+
+# Dependencies / generated
+node_modules/
+vendor/
+
+# Archives
+*.zip
+*.tar
+*.gz
